@@ -1,0 +1,185 @@
+/* =====================================
+   RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   BODY
+===================================== */
+
+body {
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =====================================
+   GAME CONTAINER
+===================================== */
+
+.gameContainer {
+    width: 100vw;
+    height: 100vh;
+
+    position: relative;
+    overflow: hidden;
+
+    background-image: url("bc.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+}
+
+
+/* =====================================
+   DINO
+===================================== */
+
+.dino {
+    width: 200px;
+    height: 150px;
+
+    position: absolute;
+
+    bottom: 0;
+    left: 30vw;
+
+    background-image: url("dino.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center bottom;
+}
+
+
+/* =====================================
+   OBSTACLE
+===================================== */
+
+.obstacle {
+    width: 90px;
+    height: 100px;
+
+    background-image: url("ele.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+
+    position: absolute;
+    bottom: 0;
+    left: 100vw;
+}
+
+
+/* =====================================
+   OBSTACLE ANIMATION
+===================================== */
+
+.obstacleAni {
+    animation: obstacleAni 2.5s linear infinite;
+}
+
+
+/* =====================================
+   GAME OVER
+===================================== */
+
+.gameOver {
+    position: absolute;
+
+    top: 50px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 53px;
+    font-weight: bold;
+
+    text-align: center;
+
+    visibility: hidden;
+
+    z-index: 100;
+}
+
+
+/* Restart text */
+
+.restartText {
+    margin-top: 10px;
+
+    font-size: 22px;
+    font-weight: normal;
+}
+
+
+/* =====================================
+   SCORE
+===================================== */
+
+#scoreCont {
+    position: absolute;
+
+    top: 20px;
+    right: 30px;
+
+    padding: 10px 15px;
+
+    font-size: 25px;
+    font-weight: bold;
+
+    border: 2px solid black;
+    border-radius: 10px;
+
+    z-index: 100;
+}
+
+
+/* =====================================
+   DINO JUMP
+===================================== */
+
+.animateDino {
+    animation: dinoJump 0.6s linear;
+}
+
+
+/* =====================================
+   DINO JUMP KEYFRAMES
+===================================== */
+
+@keyframes dinoJump {
+
+    0% {
+        bottom: 0;
+    }
+
+    50% {
+        bottom: 350px;
+    }
+
+    100% {
+        bottom: 0;
+    }
+}
+
+
+/* =====================================
+   OBSTACLE KEYFRAMES
+===================================== */
+
+@keyframes obstacleAni {
+
+    0% {
+        left: 100vw;
+    }
+
+    100% {
+        left: -150px;
+    }
+}
